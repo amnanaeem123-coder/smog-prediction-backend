@@ -40,11 +40,13 @@ import airport
 # ------------------------------------------------------------
 SCRIPT_DIR = os.path.dirname(os.path.abspath(__file__))
 
-# Main model (shown in the app). Trained with visibility 5 hours before.
-MODEL_PATH = os.path.join(SCRIPT_DIR, "model", "xgb_model_lag5.pkl")
-MODEL_NAME = "lag5"
-# Old model. Runs in the background only, for comparison.
-OLD_MODEL_PATH = os.path.join(SCRIPT_DIR, "model", "xgb_model_with_pollution_final.pkl")
+# Main model (shown in the app). Trained on REAL airport visibility,
+# with the airport visibility 5 hours before as input (retrain_airport.py).
+MODEL_PATH = os.path.join(SCRIPT_DIR, "model", "xgb_model_airport.pkl")
+MODEL_NAME = "airport"
+# Previous model (lag5, trained on Visual Crossing). Runs in the background
+# only, so verify.py can compare both on exactly the same hours.
+OLD_MODEL_PATH = os.path.join(SCRIPT_DIR, "model", "xgb_model_lag5.pkl")
 
 # Frontend app folder (the live server reads this file)
 # On GitHub (cloud) the files are saved inside the repository instead

@@ -1,6 +1,6 @@
 """
 compare.py
-Shows, hour by hour, what the NEW model and the OLD model predicted
+Shows, hour by hour, what the CURRENT model and the PREVIOUS model predicted
 and what the real visibility was. Only hours where both models predicted.
 
 How to run (Anaconda Prompt):
@@ -27,16 +27,20 @@ def risk(v):
 with open(LOG_PATH, newline="", encoding="utf-8") as f:
     rows = list(csv.DictReader(f))
 
+# Only the current model (the model of the newest row), with its comparison
+current_model = rows[-1].get("model", "") if rows else ""
+print(f"Current model: {current_model} | compared with the previous model on the same hours\n")
+
 # One row per city and hour (the latest prediction), both models present
 latest = {}
 for r in rows:
-    if r.get("old_predicted_km"):
+    if r.get("old_predicted_km") and r.get("model", "") == current_model:
         key = (r["city"], r["target_time"])
         if key not in latest or r["run_time"] >= latest[key]["run_time"]:
             latest[key] = r
 pairs = sorted(latest.values(), key=lambda r: (r["target_time"], r["city"]))
 
-print(f"{'Hour':<17}{'City':<12}{'REAL':>14}{'NEW model':>20}{'OLD model':>20}   Closer")
+print(f"{'Hour':<17}{'City':<12}{'REAL':>14}{'CURRENT model':>20}{'PREVIOUS model':>20}   Closer")
 print("-" * 92)
 
 new_wins = old_wins = ties = new_right = old_right = checked = 0
@@ -56,10 +60,10 @@ for r in pairs:
         closer = "same"
         ties += 1
     elif new_err < old_err:
-        closer = "NEW"
+        closer = "CURRENT"
         new_wins += 1
     else:
-        closer = "OLD"
+        closer = "PREVIOUS"
         old_wins += 1
     new_right += risk(new) == risk(real)
     old_right += risk(old) == risk(real)
@@ -69,8 +73,8 @@ for r in pairs:
 print("-" * 92)
 if checked:
     print(f"Checked hours: {checked}")
-    print(f"Closer to real visibility:  NEW {new_wins} | OLD {old_wins} | same {ties}")
-    print(f"Correct risk level:         NEW {new_right} of {checked} | OLD {old_right} of {checked}")
+    print(f"Closer to real visibility:  CURRENT {new_wins} | PREVIOUS {old_wins} | same {ties}")
+    print(f"Correct risk level:         CURRENT {new_right} of {checked} | PREVIOUS {old_right} of {checked}")
 else:
     print("No hours checked yet. A prediction is checked 1 hour after its time.")
 

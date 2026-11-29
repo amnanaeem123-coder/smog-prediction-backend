@@ -1,0 +1,63 @@
+Rows in the old dataset: 36700
+Rows with an airport reading now and 5 hours before: 33756
+Rows per city: Multan 10950, Lahore 10570, Islamabad 9009, Faisalabad 3227
+Risk levels in the new data: CRITICAL 1756, HIGH 7908, MODERATE 15974, LOW 8031, SAFE 87
+
+Features (31): temp, humidity, dew, windspeed, windgust, winddir, sealevelpressure, cloudcover, precip, snow, snowdepth, month, hour, is_smog_prone_hour, dew_point_depression, city_Faisalabad, city_Islamabad, city_Lahore, city_Multan, visibility_prev_reading, winddir_sin, winddir_cos, aqi, co, no, no2, o3, so2, pm2_5, pm10, nh3
+Training rows: 27004 (until 27 Nov 2024)
+Testing rows:  6752 (from 27 Nov 2024)
+
+=== XGBoost (airport target) ===
+R2: 0.7794 | MAE: 0.597 km | RMSE: 0.816 km
+Risk level correct: 78.6%
+CRITICAL recall: 73.3%
+Danger hours caught (MODERATE or worse): 4492 of 4674 (96.1%)
+False alarms: 585
+
+=== Random Forest (airport target) ===
+R2: 0.7654 | MAE: 0.617 km | RMSE: 0.842 km
+Risk level correct: 77.8%
+CRITICAL recall: 50.9%
+Danger hours caught (MODERATE or worse): 4520 of 4674 (96.7%)
+False alarms: 650
+
+=== SVM (airport target) ===
+R2: 0.7539 | MAE: 0.644 km | RMSE: 0.862 km
+Risk level correct: 79.1%
+CRITICAL recall: 61.2%
+Danger hours caught (MODERATE or worse): 4463 of 4674 (95.5%)
+False alarms: 545
+
+=== Current live model lag5 (Visual Crossing target) ===
+R2: -3.6766 | MAE: 2.724 km | RMSE: 3.759 km
+Risk level correct: 46.9%
+CRITICAL recall: 42.2%
+Danger hours caught (MODERATE or worse): 2946 of 4674 (63.0%)
+False alarms: 459
+
+=== COMPARISON TABLE (same test rows, airport visibility) ===
+model                                                   R2     MAE  accuracy  CRITICAL   danger  false al.
+XGBoost (airport target)                             0.779    0.60     78.6%     73.3%    96.1%        585
+Random Forest (airport target)                       0.765    0.62     77.8%     50.9%    96.7%        650
+SVM (airport target)                                 0.754    0.64     79.1%     61.2%    95.5%        545
+Current live model lag5 (Visual Crossing target)    -3.677    2.72     46.9%     42.2%    63.0%        459
+
+=== XGBoost (airport target) by city ===
+  Lahore       81.1% correct, danger caught 1129 of 1174
+  Islamabad    78.1% correct, danger caught 449 of 531
+  Faisalabad   78.7% correct, danger caught 958 of 985
+  Multan       77.3% correct, danger caught 1956 of 1984
+
+=== XGBoost (airport target) per risk level ===
+              precision    recall  f1-score   support
+
+    CRITICAL       0.71      0.73      0.72       232
+        HIGH       0.68      0.65      0.67      1004
+    MODERATE       0.77      0.87      0.82      3438
+         LOW       0.88      0.72      0.79      2063
+        SAFE       0.00      0.00      0.00        15
+
+    accuracy                           0.79      6752
+   macro avg       0.61      0.59      0.60      6752
+weighted avg       0.79      0.79      0.78      6752
+

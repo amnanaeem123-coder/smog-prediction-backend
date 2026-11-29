@@ -57,6 +57,15 @@ LOG_COLUMNS = ["run_time", "city", "target_time", "predicted_km", "predicted_ris
 # Predictions made from this time on came from the new model
 SWITCH_TIME = "2026-11-23 22:45:00"
 
+# Names shown in the summary for each model
+MODEL_TITLES = {
+    "old": "FIRST MODEL (until 23 Nov 22:45)",
+    "lag5": "LAG5 MODEL (23 Nov to 29 Nov)",
+    "airport": "AIRPORT MODEL (current, from 29 Nov)",
+}
+CURRENT_MODEL = "airport"
+PREVIOUS_MODEL = "lag5"
+
 CITY_COORDS = {
     'Lahore':     [31.5204, 74.3587],
     'Islamabad':  [33.6844, 73.0479],
@@ -223,24 +232,28 @@ def summarize(rows):
     unique = unique_rows(rows)
     done = [r for r in unique if r.get("actual_km")]
 
-    old_rows = unique_rows([r for r in rows if model_of(r) == "old"])
-    new_rows = unique_rows([r for r in rows if model_of(r) == "lag5"])
-    paired = [r for r in new_rows if r.get("old_predicted_km")]
-
     lines = []
     lines.append(f"Rows in log file:     {total_rows}")
     lines.append(f"Duplicates ignored:   {total_rows - len(unique)}")
     lines.append(f"Unique predictions:   {len(unique)}")
     lines.append(f"Predictions checked:  {len(done)}")
     lines.append(f"Waiting to be checked: {len(unique) - len(done)}")
-    lines.append("")
-    lines += stats_lines(old_rows, "predicted_km", "OLD MODEL (until 23 Nov 22:45)")
-    lines.append("")
-    lines += stats_lines(new_rows, "predicted_km", "NEW MODEL lag5 (from 23 Nov 22:45)")
+    lines.append("(Real visibility is measured at the airports.)")
+
+    # Each model separately (the current model first)
+    for name in [CURRENT_MODEL, PREVIOUS_MODEL, "old"]:
+        model_rows = unique_rows([r for r in rows if model_of(r) == name])
+        if model_rows:
+            lines.append("")
+            lines += stats_lines(model_rows, "predicted_km", MODEL_TITLES.get(name, name))
+
+    # Current model and previous model on exactly the same hours
+    current_rows = unique_rows([r for r in rows if model_of(r) == CURRENT_MODEL])
+    paired = [r for r in current_rows if r.get("old_predicted_km")]
     lines.append("")
     lines.append("SIDE BY SIDE on exactly the same hours:")
-    lines += stats_lines(paired, "predicted_km", " New model:")
-    lines += stats_lines(paired, "old_predicted_km", " Old model:")
+    lines += stats_lines(paired, "predicted_km", " Airport model (current):")
+    lines += stats_lines(paired, "old_predicted_km", " Lag5 model (previous):")
     return "\n".join(lines)
 
 

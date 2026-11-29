@@ -32,6 +32,7 @@ AIRPORTS = {
 CODE_TO_CITY = {code: city for city, code in AIRPORTS.items()}
 
 CAP_KM = 10.0            # airports report 10 km and more as 9999
+CLEAR_KM = 9.9           # 9999 m (shown as 9.99 km) and above means "10 km or more"
 MILES_TO_KM = 1.609344
 URL = "https://mesonet.agron.iastate.edu/cgi-bin/request/asos.py"
 
@@ -59,12 +60,20 @@ def _download(start, end):
         ("report_type", "3"), ("report_type", "4"),
     ]
 
-    # Try up to 4 times. If the service says "too many requests", wait and retry.
+    # Try up to 5 times. If the service is busy (429) or the connection
+    # breaks in the middle of the download, wait and try again.
     response = None
-    for attempt in range(4):
-        response = requests.get(URL, params=params, timeout=90)
-        if response.status_code == 429:
-            wait = 15 * (attempt + 1)
+    for attempt in range(5):
+        wait = 15 * (attempt + 1)
+        try:
+            response = requests.get(URL, params=params, timeout=120)
+        except requests.exceptions.RequestException as e:
+            if attempt == 4:
+                raise
+            print(f"  Connection problem ({type(e).__name__}), trying again in {wait} seconds...")
+            time.sleep(wait)
+            continue
+        if response.status_code == 429 and attempt < 4:
             print(f"  Airport service busy, waiting {wait} seconds...")
             time.sleep(wait)
             continue
@@ -83,6 +92,10 @@ def _download(start, end):
             continue
         try:
             km = float(line["vsby"]) * MILES_TO_KM
+            # Airports write "10 km or more" as 9999 m, which is 9.99 km.
+            # Count it as 10 km, so clear hours are SAFE and not LOW.
+            if km >= CLEAR_KM:
+                km = CAP_KM
             vis[city].append((when, round(min(km, CAP_KM), 2)))
         except (KeyError, ValueError, TypeError):
             pass
