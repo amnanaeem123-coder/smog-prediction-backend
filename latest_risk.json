@@ -9,21 +9,21 @@
   {
     "city": "Islamabad",
     "datetime": "2026-12-05 01:00:00",
-    "visibility_km": 1.59,
+    "visibility_km": 1.4,
     "risk_level": "HIGH",
     "recommendation": "Speed Limit 40 km/h — Caution Required"
   },
   {
     "city": "Faisalabad",
     "datetime": "2026-12-05 01:00:00",
-    "visibility_km": 0.45,
+    "visibility_km": 0.48,
     "risk_level": "CRITICAL",
     "recommendation": "Motorway Closure Required"
   },
   {
     "city": "Multan",
     "datetime": "2026-12-05 01:00:00",
-    "visibility_km": 1.3,
+    "visibility_km": 1.42,
     "risk_level": "HIGH",
     "recommendation": "Speed Limit 40 km/h — Caution Required"
   }
