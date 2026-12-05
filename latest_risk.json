@@ -1,29 +1,29 @@
 [
   {
     "city": "Lahore",
-    "datetime": "2026-12-05 20:00:00",
-    "visibility_km": 1.33,
+    "datetime": "2026-12-05 21:00:00",
+    "visibility_km": 1.64,
     "risk_level": "HIGH",
     "recommendation": "Speed Limit 40 km/h — Caution Required"
   },
   {
     "city": "Islamabad",
-    "datetime": "2026-12-05 20:00:00",
-    "visibility_km": 1.47,
+    "datetime": "2026-12-05 21:00:00",
+    "visibility_km": 1.24,
     "risk_level": "HIGH",
     "recommendation": "Speed Limit 40 km/h — Caution Required"
   },
   {
     "city": "Faisalabad",
-    "datetime": "2026-12-05 20:00:00",
+    "datetime": "2026-12-05 21:00:00",
     "visibility_km": 0.39,
     "risk_level": "CRITICAL",
     "recommendation": "Motorway Closure Required"
   },
   {
     "city": "Multan",
-    "datetime": "2026-12-05 20:00:00",
-    "visibility_km": 1.38,
+    "datetime": "2026-12-05 21:00:00",
+    "visibility_km": 1.24,
     "risk_level": "HIGH",
     "recommendation": "Speed Limit 40 km/h — Caution Required"
   }
