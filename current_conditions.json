@@ -1,11 +1,11 @@
 {
   "source": "Airport visibility (METAR) and OpenWeather air quality, updated every hour",
-  "updated_at": "2026-12-07T08:01:16.894022+05:00",
+  "updated_at": "2026-12-07T08:20:53.832426+05:00",
   "data": [
     {
       "city": "Lahore",
-      "datetime": "2026-12-07T08:01:16.230450+05:00",
-      "visibility_km": 1.5,
+      "datetime": "2026-12-07T08:20:53.410070+05:00",
+      "visibility_km": 1.0,
       "risk_level": "HIGH",
       "recommendation": "Speed Limit 40 km/h - Caution Required",
       "aqi": 5,
@@ -16,12 +16,12 @@
       "o3": 15.64,
       "so2": 1.82,
       "co": 1599.92,
-      "temperature_c": 9.99,
-      "humidity": 87
+      "temperature_c": 10.99,
+      "humidity": 82
     },
     {
       "city": "Islamabad",
-      "datetime": "2026-12-07T08:01:16.453420+05:00",
+      "datetime": "2026-12-07T08:20:53.480581+05:00",
       "visibility_km": 2.99,
       "risk_level": "MODERATE",
       "recommendation": "Speed Limit 60 km/h - Caution Required",
@@ -33,12 +33,12 @@
       "o3": 37.03,
       "so2": 3.47,
       "co": 944.61,
-      "temperature_c": 8.23,
+      "temperature_c": 8.79,
       "humidity": 89
     },
     {
       "city": "Faisalabad",
-      "datetime": "2026-12-07T08:01:16.674206+05:00",
+      "datetime": "2026-12-07T08:20:53.654062+05:00",
       "visibility_km": 0.8,
       "risk_level": "HIGH",
       "recommendation": "Speed Limit 40 km/h - Caution Required",
@@ -51,14 +51,14 @@
       "so2": 1.3,
       "co": 1479.13,
       "temperature_c": 13.68,
-      "humidity": 51
+      "humidity": 50
     },
     {
       "city": "Multan",
-      "datetime": "2026-12-07T08:01:16.893710+05:00",
-      "visibility_km": 0.35,
-      "risk_level": "CRITICAL",
-      "recommendation": "Motorway Closure Required",
+      "datetime": "2026-12-07T08:20:53.832172+05:00",
+      "visibility_km": 0.5,
+      "risk_level": "HIGH",
+      "recommendation": "Speed Limit 40 km/h - Caution Required",
       "aqi": 5,
       "aqi_label": "Very Poor",
       "pm2_5": 265.96,
@@ -67,8 +67,8 @@
       "o3": 13.94,
       "so2": 0.72,
       "co": 1669.42,
-      "temperature_c": 11,
-      "humidity": 93
+      "temperature_c": 12,
+      "humidity": 94
     }
   ]
 }
