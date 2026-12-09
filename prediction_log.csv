@@ -1527,10 +1527,10 @@ run_time,city,target_time,predicted_km,predicted_risk,weather_source,actual_km,a
 2026-12-09 10:00:59,Islamabad,2026-12-09 15:00:00,4.95,MODERATE,One Call 4.0 (hourly),6.00,LOW,NO,2026-12-09 16:01:14,airport,16.98,SAFE,6.0,airport+corrected,airport
 2026-12-09 10:00:59,Faisalabad,2026-12-09 15:00:00,2.86,MODERATE,One Call 4.0 (hourly),4.01,MODERATE,YES,2026-12-09 16:01:14,airport,23.77,SAFE,2.0,airport+corrected,airport
 2026-12-09 10:00:59,Multan,2026-12-09 15:00:00,1.89,HIGH,One Call 4.0 (hourly),3.49,MODERATE,NO,2026-12-09 16:01:14,airport,15.46,SAFE,1.5,airport+corrected,airport
-2026-12-09 11:00:55,Lahore,2026-12-09 16:00:00,4.51,MODERATE,One Call 4.0 (hourly),,,,,airport,6.74,LOW,4.01,airport+corrected,
-2026-12-09 11:00:55,Islamabad,2026-12-09 16:00:00,5.01,LOW,One Call 4.0 (hourly),,,,,airport,17.92,SAFE,6.0,airport+corrected,
-2026-12-09 11:00:55,Faisalabad,2026-12-09 16:00:00,2.44,MODERATE,One Call 4.0 (hourly),,,,,airport,24.02,SAFE,2.49,airport+corrected,
-2026-12-09 11:00:55,Multan,2026-12-09 16:00:00,2.01,MODERATE,One Call 4.0 (hourly),,,,,airport,20.53,SAFE,1.8,airport+corrected,
+2026-12-09 11:00:55,Lahore,2026-12-09 16:00:00,4.51,MODERATE,One Call 4.0 (hourly),4.01,MODERATE,YES,2026-12-09 17:01:07,airport,6.74,LOW,4.01,airport+corrected,airport
+2026-12-09 11:00:55,Islamabad,2026-12-09 16:00:00,5.01,LOW,One Call 4.0 (hourly),6.00,LOW,YES,2026-12-09 17:01:07,airport,17.92,SAFE,6.0,airport+corrected,airport
+2026-12-09 11:00:55,Faisalabad,2026-12-09 16:00:00,2.44,MODERATE,One Call 4.0 (hourly),4.01,MODERATE,YES,2026-12-09 17:01:07,airport,24.02,SAFE,2.49,airport+corrected,airport
+2026-12-09 11:00:55,Multan,2026-12-09 16:00:00,2.01,MODERATE,One Call 4.0 (hourly),4.01,MODERATE,YES,2026-12-09 17:01:07,airport,20.53,SAFE,1.8,airport+corrected,airport
 2026-12-09 12:01:00,Lahore,2026-12-09 17:00:00,4.28,MODERATE,One Call 4.0 (hourly),,,,,airport,4.45,MODERATE,4.01,airport+corrected,
 2026-12-09 12:01:00,Islamabad,2026-12-09 17:00:00,5.02,LOW,One Call 4.0 (hourly),,,,,airport,10.27,SAFE,6.0,airport+corrected,
 2026-12-09 12:01:00,Faisalabad,2026-12-09 17:00:00,2.69,MODERATE,One Call 4.0 (hourly),,,,,airport,22.24,SAFE,2.49,airport+corrected,
@@ -1551,3 +1551,7 @@ run_time,city,target_time,predicted_km,predicted_risk,weather_source,actual_km,a
 2026-12-09 16:01:11,Islamabad,2026-12-09 21:00:00,5.18,LOW,One Call 4.0 (hourly),,,,,airport,12.88,SAFE,6.0,airport+corrected,
 2026-12-09 16:01:11,Faisalabad,2026-12-09 21:00:00,4.37,MODERATE,One Call 4.0 (hourly),,,,,airport,23.81,SAFE,4.01,airport+corrected,
 2026-12-09 16:01:11,Multan,2026-12-09 21:00:00,3.51,MODERATE,One Call 4.0 (hourly),,,,,airport,8.95,LOW,3.49,airport+corrected,
+2026-12-09 17:01:05,Lahore,2026-12-09 22:00:00,4.13,MODERATE,One Call 4.0 (hourly),,,,,airport,4.0,MODERATE,4.01,airport+corrected,
+2026-12-09 17:01:05,Islamabad,2026-12-09 22:00:00,4.91,MODERATE,One Call 4.0 (hourly),,,,,airport,13.8,SAFE,6.0,airport+corrected,
+2026-12-09 17:01:05,Faisalabad,2026-12-09 22:00:00,4.38,MODERATE,One Call 4.0 (hourly),,,,,airport,24.08,SAFE,4.01,airport+corrected,
+2026-12-09 17:01:05,Multan,2026-12-09 22:00:00,3.82,MODERATE,One Call 4.0 (hourly),,,,,airport,7.37,LOW,4.01,airport+corrected,
