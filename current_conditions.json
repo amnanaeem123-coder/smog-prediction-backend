@@ -1,10 +1,10 @@
 {
   "source": "Airport visibility (METAR) and OpenWeather air quality, updated every hour",
-  "updated_at": "2026-12-09T07:31:00.510870+05:00",
+  "updated_at": "2026-12-09T08:01:12.503757+05:00",
   "data": [
     {
       "city": "Lahore",
-      "datetime": "2026-12-09T07:30:59.379737+05:00",
+      "datetime": "2026-12-09T08:01:09.802568+05:00",
       "visibility_km": 2.99,
       "risk_level": "MODERATE",
       "recommendation": "Speed Limit 60 km/h - Caution Required",
@@ -21,7 +21,7 @@
     },
     {
       "city": "Islamabad",
-      "datetime": "2026-12-09T07:30:59.748337+05:00",
+      "datetime": "2026-12-09T08:01:10.257220+05:00",
       "visibility_km": 5.01,
       "risk_level": "LOW",
       "recommendation": "Reduced Speed Advised - Monitor Conditions",
@@ -33,15 +33,15 @@
       "o3": 42.75,
       "so2": 4.27,
       "co": 1286.37,
-      "temperature_c": 8.23,
-      "humidity": 76
+      "temperature_c": 8.79,
+      "humidity": 74
     },
     {
       "city": "Faisalabad",
-      "datetime": "2026-12-09T07:31:00.131372+05:00",
-      "visibility_km": 2.49,
-      "risk_level": "MODERATE",
-      "recommendation": "Speed Limit 60 km/h - Caution Required",
+      "datetime": "2026-12-09T08:01:10.750515+05:00",
+      "visibility_km": 1.5,
+      "risk_level": "HIGH",
+      "recommendation": "Speed Limit 40 km/h - Caution Required",
       "aqi": 5,
       "aqi_label": "Very Poor",
       "pm2_5": 184.4,
@@ -51,14 +51,14 @@
       "so2": 1.75,
       "co": 1967.17,
       "temperature_c": 14.64,
-      "humidity": 18
+      "humidity": 19
     },
     {
       "city": "Multan",
-      "datetime": "2026-12-09T07:31:00.510565+05:00",
-      "visibility_km": 2.0,
-      "risk_level": "MODERATE",
-      "recommendation": "Speed Limit 60 km/h - Caution Required",
+      "datetime": "2026-12-09T08:01:12.503510+05:00",
+      "visibility_km": 1.8,
+      "risk_level": "HIGH",
+      "recommendation": "Speed Limit 40 km/h - Caution Required",
       "aqi": 5,
       "aqi_label": "Very Poor",
       "pm2_5": 117.88,
