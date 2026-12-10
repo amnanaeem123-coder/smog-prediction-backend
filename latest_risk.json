@@ -9,14 +9,14 @@
   {
     "city": "Islamabad",
     "datetime": "2026-12-10 17:00:00",
-    "visibility_km": 3.27,
+    "visibility_km": 3.26,
     "risk_level": "MODERATE",
     "recommendation": "Speed Limit 60 km/h — Caution Required"
   },
   {
     "city": "Faisalabad",
     "datetime": "2026-12-10 17:00:00",
-    "visibility_km": 1.55,
+    "visibility_km": 1.88,
     "risk_level": "HIGH",
     "recommendation": "Speed Limit 40 km/h — Caution Required"
   },
