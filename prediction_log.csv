@@ -2027,13 +2027,13 @@ run_time,city,target_time,predicted_km,predicted_risk,weather_source,actual_km,a
 2026-12-14 09:00:59,Islamabad,2026-12-14 14:00:00,5.2,LOW,One Call 4.0 (hourly),6.00,LOW,YES,2026-12-14 15:01:09,airport,5.08,LOW,6.0,airport+corrected,airport
 2026-12-14 09:00:59,Faisalabad,2026-12-14 14:00:00,4.58,MODERATE,One Call 4.0 (hourly),4.01,MODERATE,YES,2026-12-14 15:01:09,airport,22.28,SAFE,1.5,airport+corrected,airport
 2026-12-14 09:00:59,Multan,2026-12-14 14:00:00,3.27,MODERATE,One Call 4.0 (hourly),4.01,MODERATE,YES,2026-12-14 15:01:09,airport,13.47,SAFE,1.0,airport+corrected,airport
-2026-12-14 09:59:02,Lahore,2026-12-14 15:00:00,3.45,MODERATE,One Call 4.0 (hourly),,,,,airport,4.45,MODERATE,1.21,airport+corrected,
-2026-12-14 09:59:02,Islamabad,2026-12-14 15:00:00,5.32,LOW,One Call 4.0 (hourly),,,,,airport,10.62,SAFE,6.0,airport+corrected,
-2026-12-14 09:59:02,Faisalabad,2026-12-14 15:00:00,4.0,MODERATE,One Call 4.0 (hourly),,,,,airport,23.26,SAFE,2.0,airport+corrected,
-2026-12-14 09:59:02,Multan,2026-12-14 15:00:00,3.2,MODERATE,One Call 4.0 (hourly),,,,,airport,3.64,MODERATE,1.21,airport+corrected,
-2026-12-14 10:00:53,Islamabad,2026-12-14 15:00:00,5.32,LOW,One Call 4.0 (hourly),,,,,airport,10.62,SAFE,6.0,airport+corrected,
-2026-12-14 10:00:53,Faisalabad,2026-12-14 15:00:00,4.0,MODERATE,One Call 4.0 (hourly),,,,,airport,23.26,SAFE,2.0,airport+corrected,
-2026-12-14 10:00:53,Multan,2026-12-14 15:00:00,3.2,MODERATE,One Call 4.0 (hourly),,,,,airport,3.64,MODERATE,1.21,airport+corrected,
+2026-12-14 09:59:02,Lahore,2026-12-14 15:00:00,3.45,MODERATE,One Call 4.0 (hourly),3.49,MODERATE,YES,2026-12-14 16:01:11,airport,4.45,MODERATE,1.21,airport+corrected,airport
+2026-12-14 09:59:02,Islamabad,2026-12-14 15:00:00,5.32,LOW,One Call 4.0 (hourly),6.00,LOW,YES,2026-12-14 16:01:11,airport,10.62,SAFE,6.0,airport+corrected,airport
+2026-12-14 09:59:02,Faisalabad,2026-12-14 15:00:00,4.0,MODERATE,One Call 4.0 (hourly),4.01,MODERATE,YES,2026-12-14 16:01:11,airport,23.26,SAFE,2.0,airport+corrected,airport
+2026-12-14 09:59:02,Multan,2026-12-14 15:00:00,3.2,MODERATE,One Call 4.0 (hourly),4.01,MODERATE,YES,2026-12-14 16:01:11,airport,3.64,MODERATE,1.21,airport+corrected,airport
+2026-12-14 10:00:53,Islamabad,2026-12-14 15:00:00,5.32,LOW,One Call 4.0 (hourly),6.00,LOW,YES,2026-12-14 16:01:11,airport,10.62,SAFE,6.0,airport+corrected,airport
+2026-12-14 10:00:53,Faisalabad,2026-12-14 15:00:00,4.0,MODERATE,One Call 4.0 (hourly),4.01,MODERATE,YES,2026-12-14 16:01:11,airport,23.26,SAFE,2.0,airport+corrected,airport
+2026-12-14 10:00:53,Multan,2026-12-14 15:00:00,3.2,MODERATE,One Call 4.0 (hourly),4.01,MODERATE,YES,2026-12-14 16:01:11,airport,3.64,MODERATE,1.21,airport+corrected,airport
 2026-12-14 11:01:03,Lahore,2026-12-14 16:00:00,3.51,MODERATE,One Call 4.0 (hourly),,,,,airport,3.78,MODERATE,1.21,airport+corrected,
 2026-12-14 11:01:03,Islamabad,2026-12-14 16:00:00,5.42,LOW,One Call 4.0 (hourly),,,,,airport,11.15,SAFE,6.0,airport+corrected,
 2026-12-14 11:01:03,Faisalabad,2026-12-14 16:00:00,4.27,MODERATE,One Call 4.0 (hourly),,,,,airport,25.11,SAFE,2.99,airport+corrected,
@@ -2054,3 +2054,7 @@ run_time,city,target_time,predicted_km,predicted_risk,weather_source,actual_km,a
 2026-12-14 15:01:07,Islamabad,2026-12-14 20:00:00,5.52,LOW,One Call 4.0 (hourly),,,,,airport,1.69,HIGH,6.0,airport+corrected,
 2026-12-14 15:01:07,Faisalabad,2026-12-14 20:00:00,4.25,MODERATE,One Call 4.0 (hourly),,,,,airport,21.47,SAFE,4.01,airport+corrected,
 2026-12-14 15:01:07,Multan,2026-12-14 20:00:00,3.52,MODERATE,One Call 4.0 (hourly),,,,,airport,7.63,LOW,4.01,airport+corrected,
+2026-12-14 16:01:08,Lahore,2026-12-14 21:00:00,4.02,MODERATE,One Call 4.0 (hourly),,,,,airport,3.62,MODERATE,3.49,airport+corrected,
+2026-12-14 16:01:08,Islamabad,2026-12-14 21:00:00,5.33,LOW,One Call 4.0 (hourly),,,,,airport,6.32,LOW,6.0,airport+corrected,
+2026-12-14 16:01:08,Faisalabad,2026-12-14 21:00:00,4.22,MODERATE,One Call 4.0 (hourly),,,,,airport,24.83,SAFE,4.01,airport+corrected,
+2026-12-14 16:01:08,Multan,2026-12-14 21:00:00,3.68,MODERATE,One Call 4.0 (hourly),,,,,airport,10.42,SAFE,4.01,airport+corrected,
