@@ -2,7 +2,7 @@
   {
     "city": "Lahore",
     "datetime": "2026-12-18 15:00:00",
-    "visibility_km": 4.27,
+    "visibility_km": 4.19,
     "risk_level": "MODERATE",
     "recommendation": "Speed Limit 60 km/h — Caution Required"
   },
@@ -16,14 +16,14 @@
   {
     "city": "Faisalabad",
     "datetime": "2026-12-18 15:00:00",
-    "visibility_km": 3.75,
+    "visibility_km": 4.52,
     "risk_level": "MODERATE",
     "recommendation": "Speed Limit 60 km/h — Caution Required"
   },
   {
     "city": "Multan",
     "datetime": "2026-12-18 15:00:00",
-    "visibility_km": 3.52,
+    "visibility_km": 3.59,
     "risk_level": "MODERATE",
     "recommendation": "Speed Limit 60 km/h — Caution Required"
   }
