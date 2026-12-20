@@ -1,13 +1,13 @@
 {
   "source": "Airport visibility (METAR) and OpenWeather air quality, updated every hour",
-  "updated_at": "2026-12-20T11:00:57.041645+05:00",
+  "updated_at": "2026-12-20T11:08:29.044093+05:00",
   "data": [
     {
       "city": "Lahore",
-      "datetime": "2026-12-20T11:00:56.485076+05:00",
-      "visibility_km": 1.5,
-      "risk_level": "HIGH",
-      "recommendation": "Speed Limit 40 km/h - Caution Required",
+      "datetime": "2026-12-20T11:08:28.522529+05:00",
+      "visibility_km": 2.0,
+      "risk_level": "MODERATE",
+      "recommendation": "Speed Limit 60 km/h - Caution Required",
       "aqi": 5,
       "aqi_label": "Very Poor",
       "pm2_5": 249.61,
@@ -16,12 +16,12 @@
       "o3": 47.08,
       "so2": 2.05,
       "co": 1727.39,
-      "temperature_c": 12.99,
-      "humidity": 71
+      "temperature_c": 13.99,
+      "humidity": 72
     },
     {
       "city": "Islamabad",
-      "datetime": "2026-12-20T11:00:56.664525+05:00",
+      "datetime": "2026-12-20T11:08:28.705710+05:00",
       "visibility_km": 4.2,
       "risk_level": "MODERATE",
       "recommendation": "Speed Limit 60 km/h - Caution Required",
@@ -33,12 +33,12 @@
       "o3": 55,
       "so2": 2.4,
       "co": 1336.96,
-      "temperature_c": 13.56,
-      "humidity": 54
+      "temperature_c": 12.04,
+      "humidity": 65
     },
     {
       "city": "Faisalabad",
-      "datetime": "2026-12-20T11:00:56.855054+05:00",
+      "datetime": "2026-12-20T11:08:28.877232+05:00",
       "visibility_km": 1.5,
       "risk_level": "HIGH",
       "recommendation": "Speed Limit 40 km/h - Caution Required",
@@ -51,11 +51,11 @@
       "so2": 1.53,
       "co": 1618.95,
       "temperature_c": 20.67,
-      "humidity": 16
+      "humidity": 17
     },
     {
       "city": "Multan",
-      "datetime": "2026-12-20T11:00:57.041425+05:00",
+      "datetime": "2026-12-20T11:08:29.043874+05:00",
       "visibility_km": 0.69,
       "risk_level": "HIGH",
       "recommendation": "Speed Limit 40 km/h - Caution Required",
@@ -67,8 +67,8 @@
       "o3": 44.89,
       "so2": 0.83,
       "co": 1211.2,
-      "temperature_c": 14,
-      "humidity": 77
+      "temperature_c": 17,
+      "humidity": 63
     }
   ]
 }
