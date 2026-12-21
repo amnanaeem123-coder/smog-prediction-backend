@@ -2747,7 +2747,7 @@ run_time,city,target_time,predicted_km,predicted_risk,weather_source,actual_km,a
 2026-12-21 01:01:02,Faisalabad,2026-12-21 06:00:00,3.02,MODERATE,One Call 4.0 (hourly),,,,,airport,23.96,SAFE,4.01,airport+corrected,
 2026-12-21 01:01:02,Multan,2026-12-21 06:00:00,0.61,HIGH,One Call 4.0 (hourly),,,,,airport,9.83,LOW,2.49,airport+corrected,
 2026-12-21 02:00:48,Lahore,2026-12-21 07:00:00,3.86,MODERATE,One Call 4.0 (hourly),,,,,airport,11.99,SAFE,10.0,openweather,
-2026-12-21 02:00:48,Islamabad,2026-12-21 07:00:00,4.74,MODERATE,One Call 4.0 (hourly),,,,,airport,16.2,SAFE,10.0,openweather,
+2026-12-21 02:00:48,Islamabad,2026-12-21 07:00:00,4.74,MODERATE,One Call 4.0 (hourly),3.49,MODERATE,YES,2026-12-21 08:01:00,airport,16.2,SAFE,10.0,openweather,airport
 2026-12-21 02:00:48,Faisalabad,2026-12-21 07:00:00,5.08,LOW,One Call 4.0 (hourly),,,,,airport,21.31,SAFE,10.0,openweather,
 2026-12-21 02:00:48,Multan,2026-12-21 07:00:00,5.99,LOW,One Call 4.0 (hourly),,,,,airport,12.11,SAFE,10.0,openweather,
 2026-12-21 03:16:44,Lahore,2026-12-21 08:00:00,4.03,MODERATE,One Call 4.0 (hourly),,,,,airport,10.84,SAFE,10.0,openweather,
@@ -2774,3 +2774,7 @@ run_time,city,target_time,predicted_km,predicted_risk,weather_source,actual_km,a
 2026-12-21 07:00:52,Islamabad,2026-12-21 12:00:00,3.57,MODERATE,One Call 4.0 (hourly),,,,,airport,19.78,SAFE,3.49,airport+corrected,
 2026-12-21 07:00:52,Faisalabad,2026-12-21 12:00:00,5.28,LOW,One Call 4.0 (hourly),,,,,airport,22.36,SAFE,10.0,openweather,
 2026-12-21 07:00:52,Multan,2026-12-21 12:00:00,7.54,LOW,One Call 4.0 (hourly),,,,,airport,10.42,SAFE,10.0,openweather,
+2026-12-21 08:00:57,Lahore,2026-12-21 13:00:00,5.96,LOW,One Call 4.0 (hourly),,,,,airport,11.22,SAFE,10.0,openweather,
+2026-12-21 08:00:57,Islamabad,2026-12-21 13:00:00,4.3,MODERATE,One Call 4.0 (hourly),,,,,airport,21.98,SAFE,3.49,airport+corrected,
+2026-12-21 08:00:57,Faisalabad,2026-12-21 13:00:00,5.72,LOW,One Call 4.0 (hourly),,,,,airport,21.27,SAFE,10.0,openweather,
+2026-12-21 08:00:57,Multan,2026-12-21 13:00:00,7.6,LOW,One Call 4.0 (hourly),,,,,airport,10.48,SAFE,10.0,openweather,
