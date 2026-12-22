@@ -1,10 +1,10 @@
-Updated: 2026-12-22 18:01
+Updated: 2026-12-22 19:01
 
-Rows in log file:     2903
+Rows in log file:     2907
 Duplicates ignored:   330
-Unique predictions:   2573
+Unique predictions:   2577
 Predictions checked:  2461
-Waiting to be checked: 112
+Waiting to be checked: 116
 (Real visibility is measured at the airports.)
 
 AIRPORT MODEL (current, from 29 Nov)
