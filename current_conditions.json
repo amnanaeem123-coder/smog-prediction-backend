@@ -1,10 +1,10 @@
 {
   "source": "Airport visibility (METAR) and OpenWeather air quality, updated every hour",
-  "updated_at": "2026-12-22T05:38:37.600467+05:00",
+  "updated_at": "2026-12-22T06:01:20.021504+05:00",
   "data": [
     {
       "city": "Lahore",
-      "datetime": "2026-12-22T05:38:37.131781+05:00",
+      "datetime": "2026-12-22T06:01:19.571121+05:00",
       "visibility_km": 2.99,
       "risk_level": "MODERATE",
       "recommendation": "Speed Limit 60 km/h - Caution Required",
@@ -21,7 +21,7 @@
     },
     {
       "city": "Islamabad",
-      "datetime": "2026-12-22T05:38:37.289261+05:00",
+      "datetime": "2026-12-22T06:01:19.630441+05:00",
       "visibility_km": 3.49,
       "risk_level": "MODERATE",
       "recommendation": "Speed Limit 60 km/h - Caution Required",
@@ -33,12 +33,12 @@
       "o3": 67.63,
       "so2": 1.73,
       "co": 994.62,
-      "temperature_c": 8.79,
+      "temperature_c": 8.23,
       "humidity": 87
     },
     {
       "city": "Faisalabad",
-      "datetime": "2026-12-22T05:38:37.442393+05:00",
+      "datetime": "2026-12-22T06:01:19.827534+05:00",
       "visibility_km": 10.0,
       "risk_level": "SAFE",
       "recommendation": "Normal Operations",
@@ -55,7 +55,7 @@
     },
     {
       "city": "Multan",
-      "datetime": "2026-12-22T05:38:37.600260+05:00",
+      "datetime": "2026-12-22T06:01:20.021194+05:00",
       "visibility_km": 10.0,
       "risk_level": "SAFE",
       "recommendation": "Normal Operations",
