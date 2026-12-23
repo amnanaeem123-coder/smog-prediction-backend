@@ -1,25 +1,25 @@
-Updated: 2026-12-23 05:01
+Updated: 2026-12-23 06:01
 
-Rows in log file:     2951
+Rows in log file:     2955
 Duplicates ignored:   334
-Unique predictions:   2617
-Predictions checked:  2490
-Waiting to be checked: 127
+Unique predictions:   2621
+Predictions checked:  2493
+Waiting to be checked: 128
 (Real visibility is measured at the airports.)
 
 AIRPORT MODEL (current, from 29 Nov)
-  Checked predictions:  2126
-  Risk level correct:   1432 of 2126 (67.4%)
-  Average error:        0.79 km
-  Real danger hours (MODERATE or worse): 1812
-    caught:             1789
+  Checked predictions:  2129
+  Risk level correct:   1433 of 2129 (67.3%)
+  Average error:        0.80 km
+  Real danger hours (MODERATE or worse): 1814
+    caught:             1791
     missed:             23
-  False alarms:         219
+  False alarms:         220
   By city:
-    Lahore      397/544 correct, average error 0.79 km
-    Islamabad   323/549 correct, average error 0.88 km
+    Lahore      397/545 correct, average error 0.79 km
+    Islamabad   323/550 correct, average error 0.88 km
     Faisalabad  326/510 correct, average error 0.85 km
-    Multan      386/523 correct, average error 0.66 km
+    Multan      387/524 correct, average error 0.66 km
 
 LAG5 MODEL (23 Nov to 29 Nov)
   Checked predictions:  232
@@ -51,28 +51,28 @@ FIRST MODEL (until 23 Nov 22:45)
 
 SIDE BY SIDE on exactly the same hours:
  Airport model (current):
-  Checked predictions:  2126
-  Risk level correct:   1432 of 2126 (67.4%)
-  Average error:        0.79 km
-  Real danger hours (MODERATE or worse): 1812
-    caught:             1789
+  Checked predictions:  2129
+  Risk level correct:   1433 of 2129 (67.3%)
+  Average error:        0.80 km
+  Real danger hours (MODERATE or worse): 1814
+    caught:             1791
     missed:             23
-  False alarms:         219
+  False alarms:         220
   By city:
-    Lahore      397/544 correct, average error 0.79 km
-    Islamabad   323/549 correct, average error 0.88 km
+    Lahore      397/545 correct, average error 0.79 km
+    Islamabad   323/550 correct, average error 0.88 km
     Faisalabad  326/510 correct, average error 0.85 km
-    Multan      386/523 correct, average error 0.66 km
+    Multan      387/524 correct, average error 0.66 km
  Lag5 model (previous):
-  Checked predictions:  2126
-  Risk level correct:   400 of 2126 (18.8%)
-  Average error:        4.92 km
-  Real danger hours (MODERATE or worse): 1812
-    caught:             501
-    missed:             1311
+  Checked predictions:  2129
+  Risk level correct:   401 of 2129 (18.8%)
+  Average error:        4.91 km
+  Real danger hours (MODERATE or worse): 1814
+    caught:             502
+    missed:             1312
   False alarms:         19
   By city:
-    Lahore      268/544 correct, average error 1.90 km
-    Islamabad   112/549 correct, average error 5.20 km
+    Lahore      268/545 correct, average error 1.90 km
+    Islamabad   113/550 correct, average error 5.19 km
     Faisalabad  0/510 correct, average error 7.12 km
-    Multan      20/523 correct, average error 5.61 km
+    Multan      20/524 correct, average error 5.60 km
