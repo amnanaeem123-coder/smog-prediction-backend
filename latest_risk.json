@@ -9,7 +9,7 @@
   {
     "city": "Islamabad",
     "datetime": "2026-12-25 05:00:00",
-    "visibility_km": 3.94,
+    "visibility_km": 4.07,
     "risk_level": "MODERATE",
     "recommendation": "Speed Limit 60 km/h — Caution Required"
   },
@@ -23,7 +23,7 @@
   {
     "city": "Multan",
     "datetime": "2026-12-25 05:00:00",
-    "visibility_km": 2.27,
+    "visibility_km": 2.36,
     "risk_level": "MODERATE",
     "recommendation": "Speed Limit 60 km/h — Caution Required"
   }
