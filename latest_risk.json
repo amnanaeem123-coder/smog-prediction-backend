@@ -1,29 +1,29 @@
 [
   {
     "city": "Lahore",
-    "datetime": "2026-12-25 17:00:00",
-    "visibility_km": 1.73,
-    "risk_level": "HIGH",
-    "recommendation": "Speed Limit 40 km/h — Caution Required"
+    "datetime": "2026-12-25 18:00:00",
+    "visibility_km": 2.14,
+    "risk_level": "MODERATE",
+    "recommendation": "Speed Limit 60 km/h — Caution Required"
   },
   {
     "city": "Islamabad",
-    "datetime": "2026-12-25 17:00:00",
-    "visibility_km": 4.83,
+    "datetime": "2026-12-25 18:00:00",
+    "visibility_km": 4.63,
     "risk_level": "MODERATE",
     "recommendation": "Speed Limit 60 km/h — Caution Required"
   },
   {
     "city": "Faisalabad",
-    "datetime": "2026-12-25 17:00:00",
-    "visibility_km": 5.92,
+    "datetime": "2026-12-25 18:00:00",
+    "visibility_km": 5.58,
     "risk_level": "LOW",
     "recommendation": "Reduced Speed Advised — Monitor Conditions"
   },
   {
     "city": "Multan",
-    "datetime": "2026-12-25 17:00:00",
-    "visibility_km": 3.28,
+    "datetime": "2026-12-25 18:00:00",
+    "visibility_km": 3.72,
     "risk_level": "MODERATE",
     "recommendation": "Speed Limit 60 km/h — Caution Required"
   }
