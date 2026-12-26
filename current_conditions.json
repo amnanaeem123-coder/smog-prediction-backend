@@ -1,10 +1,10 @@
 {
   "source": "Airport visibility (METAR) and OpenWeather air quality, updated every hour",
-  "updated_at": "2026-12-26T10:41:21.202609+05:00",
+  "updated_at": "2026-12-26T11:01:21.977597+05:00",
   "data": [
     {
       "city": "Lahore",
-      "datetime": "2026-12-26T10:41:20.548164+05:00",
+      "datetime": "2026-12-26T11:01:21.351320+05:00",
       "visibility_km": 0.8,
       "risk_level": "HIGH",
       "recommendation": "Speed Limit 40 km/h - Caution Required",
@@ -21,7 +21,7 @@
     },
     {
       "city": "Islamabad",
-      "datetime": "2026-12-26T10:41:20.775391+05:00",
+      "datetime": "2026-12-26T11:01:21.563885+05:00",
       "visibility_km": 3.49,
       "risk_level": "MODERATE",
       "recommendation": "Speed Limit 60 km/h - Caution Required",
@@ -34,11 +34,11 @@
       "so2": 1.65,
       "co": 843.66,
       "temperature_c": 12.68,
-      "humidity": 82
+      "humidity": 80
     },
     {
       "city": "Faisalabad",
-      "datetime": "2026-12-26T10:41:20.986776+05:00",
+      "datetime": "2026-12-26T11:01:21.761353+05:00",
       "visibility_km": 10.0,
       "risk_level": "SAFE",
       "recommendation": "Normal Operations",
@@ -55,7 +55,7 @@
     },
     {
       "city": "Multan",
-      "datetime": "2026-12-26T10:41:21.202452+05:00",
+      "datetime": "2026-12-26T11:01:21.977331+05:00",
       "visibility_km": 0.06,
       "risk_level": "CRITICAL",
       "recommendation": "Motorway Closure Required",
