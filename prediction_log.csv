@@ -3810,7 +3810,11 @@ run_time,city,target_time,predicted_km,predicted_risk,weather_source,actual_km,a
 2026-12-31 07:29:57,Islamabad,2026-12-31 13:00:00,5.64,LOW,One Call 4.0 (hourly),6.00,LOW,YES,2026-12-31 15:35:54,airport,11.5,SAFE,6.0,airport+corrected,airport
 2026-12-31 07:29:57,Faisalabad,2026-12-31 13:00:00,5.92,LOW,One Call 4.0 (hourly),,,,,airport,26.3,SAFE,10.0,openweather,
 2026-12-31 07:29:57,Multan,2026-12-31 13:00:00,2.63,MODERATE,One Call 4.0 (hourly),4.01,MODERATE,YES,2026-12-31 15:35:54,airport,12.83,SAFE,1.0,airport+corrected,airport
-2026-12-31 15:35:52,Lahore,2026-12-31 21:00:00,3.89,MODERATE,One Call 4.0 (hourly),,,,,airport,5.94,LOW,4.01,airport+corrected,
-2026-12-31 15:35:52,Islamabad,2026-12-31 21:00:00,5.63,LOW,One Call 4.0 (hourly),,,,,airport,8.76,LOW,6.0,airport+corrected,
+2026-12-31 15:35:52,Lahore,2026-12-31 21:00:00,3.89,MODERATE,One Call 4.0 (hourly),4.01,MODERATE,YES,2026-12-31 23:37:12,airport,5.94,LOW,4.01,airport+corrected,airport
+2026-12-31 15:35:52,Islamabad,2026-12-31 21:00:00,5.63,LOW,One Call 4.0 (hourly),6.00,LOW,YES,2026-12-31 23:37:12,airport,8.76,LOW,6.0,airport+corrected,airport
 2026-12-31 15:35:52,Faisalabad,2026-12-31 21:00:00,5.12,LOW,One Call 4.0 (hourly),,,,,airport,24.81,SAFE,10.0,openweather,
-2026-12-31 15:35:52,Multan,2026-12-31 21:00:00,4.21,MODERATE,One Call 4.0 (hourly),,,,,airport,8.98,LOW,4.01,airport+corrected,
+2026-12-31 15:35:52,Multan,2026-12-31 21:00:00,4.21,MODERATE,One Call 4.0 (hourly),4.01,MODERATE,YES,2026-12-31 23:37:12,airport,8.98,LOW,4.01,airport+corrected,airport
+2026-12-31 23:37:06,Lahore,2027-01-01 05:00:00,3.84,MODERATE,One Call 4.0 (hourly),,,,,airport,2.0,MODERATE,4.01,airport+corrected,
+2026-12-31 23:37:06,Islamabad,2027-01-01 05:00:00,5.01,LOW,One Call 4.0 (hourly),,,,,airport,5.44,LOW,6.0,airport+corrected,
+2026-12-31 23:37:06,Faisalabad,2027-01-01 05:00:00,5.33,LOW,One Call 4.0 (hourly),,,,,airport,21.05,SAFE,10.0,openweather,
+2026-12-31 23:37:06,Multan,2027-01-01 05:00:00,2.48,MODERATE,One Call 4.0 (hourly),,,,,airport,5.47,LOW,2.99,airport+corrected,
